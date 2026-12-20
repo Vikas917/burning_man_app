@@ -1,20 +1,9 @@
+import 'package:burning_man_app/app/app.dart';
 import 'package:flutter/material.dart';
-import 'home_page.dart';
+import 'package:burning_man_app/core/services/firebase_service.dart';
 
-void main() {
-  runApp(MyApp());
+void main() async {
+  await FirebaseService.initialize();
+  runApp(const AppDependencies());
 }
 
-class MyApp extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Burning Man App',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
-      debugShowCheckedModeBanner: false,
-      home: HomePage()// Set the GoogleMapScreen widget as the home screen
-    );
-  }
-}

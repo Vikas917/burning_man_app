@@ -1,46 +1,44 @@
 {
   "project_info": {
-    "project_number": "385681371299",
-    "firebase_url": "https://parkme-1e11a-default-rtdb.firebaseio.com",
-    "project_id": "parkme-1e11a",
-    "storage_bucket": "parkme-1e11a.firebasestorage.app"
+    "project_number": "339878207176",
+    "project_id": "burntech-36bef",
+    "storage_bucket": "burntech-36bef.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:385681371299:android:4c9dc5f0d49bd21b464f16",
+        "mobilesdk_app_id": "1:339878207176:android:497c8f0d6106c9f87a4ffd",
         "android_client_info": {
           "package_name": "com.example.burning_man_app"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "339878207176-ub3sphahi04vmqssv27ckmm5clk98l4j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.burning_man_app",
+            "certificate_hash": "81c48787a97a59445c55b021ff235b58efcb9384"
+          }
+        },
+        {
+          "client_id": "339878207176-5j5vhti82lldo837n63sglhduf99p2c2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyD6cDIV2HeMFSi16RH_SCT9G91q3NepIzk"
+          "current_key": "AIzaSyC6f8H-V4yH-PGs8NZyjjL6luhutEZIbz0"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:385681371299:android:e58c11113f21652b464f16",
-        "android_client_info": {
-          "package_name": "com.example.parkme"
-        }
-      },
-      "oauth_client": [],
-      "api_key": [
-        {
-          "current_key": "AIzaSyD6cDIV2HeMFSi16RH_SCT9G91q3NepIzk"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "339878207176-5j5vhti82lldo837n63sglhduf99p2c2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
